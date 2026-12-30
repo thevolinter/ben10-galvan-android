@@ -1,0 +1,77 @@
+{
+  "exe_path": "\/storage\/emulated\/0\/galvan\/Galvan\/Binaries\/Win64\/Galvan-Win64-Shipping.exe",
+  "exe_size_mb": 155,
+  "machine": "0x8664",
+  "pe_magic": "0x20b",
+  "image_base": "0x140000000",
+  "entry_rva": "0x70ad710",
+  "size_of_image_mb": 159,
+  "pdata_function_count": 493495,
+  "import_dll_count": 38,
+  "import_symbol_count": 1057,
+  "sections": [
+    {
+      "name": ".text",
+      "virtual_size": 119878508,
+      "virtual_address": "0x1000",
+      "raw_size": 119878656,
+      "characteristics": "0x60000020"
+    },
+    {
+      "name": ".rdata",
+      "virtual_size": 32293556,
+      "virtual_address": "0x7255000",
+      "raw_size": 32293888,
+      "characteristics": "0x40000040"
+    },
+    {
+      "name": ".data",
+      "virtual_size": 5735540,
+      "virtual_address": "0x9122000",
+      "raw_size": 1756160,
+      "characteristics": "0xc0000040"
+    },
+    {
+      "name": ".pdata",
+      "virtual_size": 5921940,
+      "virtual_address": "0x969b000",
+      "raw_size": 5922304,
+      "characteristics": "0x40000040"
+    },
+    {
+      "name": ".msvcjmc",
+      "virtual_size": 8,
+      "virtual_address": "0x9c41000",
+      "raw_size": 512,
+      "characteristics": "0xc0000040"
+    },
+    {
+      "name": ".rodata",
+      "virtual_size": 1984,
+      "virtual_address": "0x9c42000",
+      "raw_size": 2048,
+      "characteristics": "0x40000040"
+    },
+    {
+      "name": "_RDATA",
+      "virtual_size": 383248,
+      "virtual_address": "0x9c43000",
+      "raw_size": 383488,
+      "characteristics": "0x40000040"
+    },
+    {
+      "name": ".rsrc",
+      "virtual_size": 30488,
+      "virtual_address": "0x9ca1000",
+      "raw_size": 30720,
+      "characteristics": "0x40000040"
+    },
+    {
+      "name": ".reloc",
+      "virtual_size": 2451980,
+      "virtual_address": "0x9ca9000",
+      "raw_size": 2452480,
+      "characteristics": "0x42000040"
+    }
+  ]
+}
