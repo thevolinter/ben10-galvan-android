@@ -1,13 +1,25 @@
 # Ben 10: Galvan — Android ARM64 Port & Open-Source Runtime
 
-[![Platform](https://img.shields.io/badge/Platform-Android%20ARM64%20(API%2029%2B)-3DDC84?logo=android&logoColor=white)](https://github.com/moneytheproo/ben10-galvan-android)
-[![Engine](https://img.shields.io/badge/Runtime-Box64%20ARM64%20DynaRec%20%2B%20Vulkan-blueviolet)](https://github.com/moneytheproo/ben10-galvan-android)
-[![FrameGen](https://img.shields.io/badge/GPU-Mesa%20Turnip%20%2B%202x%20FrameGen-orange)](https://github.com/moneytheproo/ben10-galvan-android)
+[![Download Official APK](https://img.shields.io/badge/Download-Official%20Pre--Built%20APK-brightgreen?style=for-the-badge&logo=android&logoColor=white)](https://volvisionmods.com/game/NJoLbMRwhPMkqJAmW5IY)
+[![Website](https://img.shields.io/badge/Website-volvisionmods.com-blue?style=for-the-badge)](https://volvisionmods.com)
+
+[![Platform](https://img.shields.io/badge/Platform-Android%20ARM64%20(API%2029%2B)-3DDC84?logo=android&logoColor=white)](https://github.com/thevolinter/ben10-galvan-android)
+[![Engine](https://img.shields.io/badge/Runtime-Box64%20ARM64%20DynaRec%20%2B%20Vulkan-blueviolet)](https://github.com/thevolinter/ben10-galvan-android)
+[![FrameGen](https://img.shields.io/badge/GPU-Mesa%20Turnip%20%2B%202x%20FrameGen-orange)](https://github.com/thevolinter/ben10-galvan-android)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An open-source **Android ARM64 native compatibility runtime, zero-copy Vulkan bridge, and touch/controller launcher** designed to run the Windows PC Unreal Engine 5 Ben 10 fan game **GALVAN** (created by Haez / `@haezdev`) directly on Android smartphones—without PC streaming or heavy desktop emulators.
 
 > **Legal & Content Disclaimer:** This repository contains **only** the open-source Android runtime, Win64/Vulkan translation shims, and launcher UI. **No copyrighted game files, `.exe` binaries, `.pak` archives, or private signing keys are included.** You must provide your own Windows PC files from the original creator's official release. Ben 10 and all related characters belong to Cartoon Network.
+
+---
+
+## Download Pre-Built Android APK
+
+Don't want to compile from source? Download the ready-to-install, signed **ARM64 Android APK** directly from our official website:
+
+- **[Download Ben 10: Galvan Android APK (Official Release)](https://volvisionmods.com/game/NJoLbMRwhPMkqJAmW5IY)**
+- **More Ports & Updates:** [https://volvisionmods.com](https://volvisionmods.com)
 
 ---
 
@@ -47,7 +59,7 @@ Running modern Unreal Engine 5 Windows games like **Ben 10: Galvan** on Android 
 
 ### Build Steps
 ```bash
-git clone https://github.com/moneytheproo/ben10-galvan-android.git
+git clone https://github.com/thevolinter/ben10-galvan-android.git
 cd ben10-galvan-android/android
 gradle assembleDebug --no-daemon
 ```
