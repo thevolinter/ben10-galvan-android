@@ -18,7 +18,7 @@ set(RUNTIME_SOURCES
 )
 
 if(ANDROID)
-    set(BOX64_ROOT "/working_dir/c_761cc31567ea99af/box64")
+    set(BOX64_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/third_party/box64-arm64")
     # Official bylaws/libadrenotools (MIT/BSD) for custom Mesa Turnip / Adreno Vulkan WSI & turbo clocks
     add_subdirectory(runtime/third_party/libadrenotools)
 
